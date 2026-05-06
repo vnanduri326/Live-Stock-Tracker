@@ -1,0 +1,18 @@
+# Never commit these
+.env
+logs/
+
+# Build output
+build/
+cmake-build-debug/
+cmake-build-release/
+
+# IDE files
+.vscode/settings.json
+.idea/
+*.user
+
+# Compiled
+*.o
+*.out
+stock_tracker
